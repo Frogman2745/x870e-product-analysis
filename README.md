@@ -1,5 +1,11 @@
 # Premium AMD X870E Competitive Analysis
 
+[![CI](https://github.com/Frogman2745/x870e-product-analysis/actions/workflows/ci.yml/badge.svg)](https://github.com/Frogman2745/x870e-product-analysis/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+**Problem.** A premium motherboard's spec sheet doesn't say when its price is worth paying, especially when strong competitors discount hard. This model answers that per buyer type, with every score traceable to a dated source.
+
+**Check it:** the model has no build step. `python -m unittest discover -s tests -v` (Python standard library) checks that the exported CSVs follow the formulas in [METHODOLOGY.md](METHODOLOGY.md): the price score, persona averages, source coverage, and the claim register. CI runs it on every push and pull request. MIT licensed.
+
 A transparent product-positioning model comparing the **ASUS ROG Crosshair X870E Hero**, **MSI MPG X870E Carbon WiFi**, and **Gigabyte X870E AORUS Master** across six decision dimensions, four buyer personas, and four ROG price scenarios.
 
 The model is designed to answer a product-management question—not to manufacture a universal winner:
